@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reiknivél</string>
+    <string name="error">Sniðið er rangt</string>
+    <string name="Error1">Sniðið er rangt</string>
+    <string name="Error2">Sniðið er rangt</string>
+    <string name="Error3">Sniðið er rangt</string>
+    <string name="Error17">Sniðið er rangt</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Vísindaleg reiknivél</string>
+    <string name="basic">Einföld reiknivél</string>
+    <string name="copy_all">Afrita allt</string>
+    <string name="copy">Afrita</string>
+    <string name="cut_all">Klippa allt</string>
+    <string name="cut">Klippa</string>
+    <string name="paste">Líma</string>
+    <string name="clear_history">Hreinsa feril</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Sniðið er rangt</string>
+</resources>

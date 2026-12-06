@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калкулатор</string>
+    <string name="error">Погрешен формат</string>
+    <string name="Error1">Погрешен формат</string>
+    <string name="Error2">Погрешен формат</string>
+    <string name="Error3">Погрешен формат</string>
+    <string name="Error17">Погрешен формат</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Научен дигитрон</string>
+    <string name="basic">Едноставен дигитрон</string>
+    <string name="copy_all">Копирај сè</string>
+    <string name="copy">Копирај</string>
+    <string name="cut_all">Отсечи ги сите</string>
+    <string name="cut">Исечи</string>
+    <string name="paste">Пресликај</string>
+    <string name="clear_history">Избриши историја</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Погрешен формат</string>
+</resources>

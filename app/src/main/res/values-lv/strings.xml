@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulators</string>
+    <string name="error">Nepareizs formāts</string>
+    <string name="Error1">Nepareizs formāts</string>
+    <string name="Error2">Nepareizs formāts</string>
+    <string name="Error3">Nepareizs formāts</string>
+    <string name="Error17">Nepareizs formāts</string>
+    <string name="OK">Labi</string>
+    <string name="advanced">Zinātniskais kalkulators</string>
+    <string name="basic">Vienkāršs kalkulators</string>
+    <string name="copy_all">Kopēt visu</string>
+    <string name="copy">Kopēt</string>
+    <string name="cut_all">Izgriezt visu</string>
+    <string name="cut">Izgriezt</string>
+    <string name="paste">Ielīmēt</string>
+    <string name="clear_history">Nodzēst vēsturi</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Nepareizs formāts</string>
+</resources>

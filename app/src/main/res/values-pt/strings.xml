@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calc.</string>
+    <string name="error">Formato incorrecto</string>
+    <string name="Error1">Formato incorrecto</string>
+    <string name="Error2">Formato incorrecto</string>
+    <string name="Error3">Formato incorrecto</string>
+    <string name="Error17">Formato incorrecto</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Calculadora científica</string>
+    <string name="basic">Calculadora simples</string>
+    <string name="copy_all">Copiar tudo</string>
+    <string name="copy">Copiar</string>
+    <string name="cut_all">Cortar tudo</string>
+    <string name="cut">Cortar</string>
+    <string name="paste">Colar</string>
+    <string name="clear_history">Limpar histórico</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Formato incorrecto</string>
+</resources>

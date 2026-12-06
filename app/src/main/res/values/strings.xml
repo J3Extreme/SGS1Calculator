@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="error">Wrong format</string>
+    <string name="Error1">Wrong format</string>
+    <string name="Error2">Wrong format</string>
+    <string name="Error3">Wrong format</string>
+    <string name="Error17">Wrong format</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Scientific calculator</string>
+    <string name="basic">Simple calculator</string>
+    <string name="copy_all">Copy all</string>
+    <string name="copy">Copy</string>
+    <string name="cut_all">Cut all</string>
+    <string name="cut">Cut</string>
+    <string name="paste">Paste</string>
+    <string name="clear_history">Clear history</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Wrong format</string>
+</resources>

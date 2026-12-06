@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кальку-\nлятор</string>
+    <string name="error">Хибний формат</string>
+    <string name="Error1">ДХибний формат</string>
+    <string name="Error2">Хибний формат</string>
+    <string name="Error3">Хибний формат</string>
+    <string name="Error17">Хибний формат</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Інженерний калькулятор</string>
+    <string name="basic">Калькулятор</string>
+    <string name="copy_all">Копіювати всі</string>
+    <string name="copy">Копіювати</string>
+    <string name="cut_all">Вирізати все</string>
+    <string name="cut">Вирізати</string>
+    <string name="paste">Вставити</string>
+    <string name="clear_history">Очистити журнал</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Хибний формат</string>
+</resources>

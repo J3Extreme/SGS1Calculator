@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Áireamhán</string>
+    <string name="error">Formáid chontráilte</string>
+    <string name="Error1">Formáid chontráilte</string>
+    <string name="Error2">Formáid chontráilte</string>
+    <string name="Error3">Formáid chontráilte</string>
+    <string name="Error17">Formáid chontráilte</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Áireamhán eolaíochta</string>
+    <string name="basic">Áireamhán simplí</string>
+    <string name="copy_all">Cóipeáil gach</string>
+    <string name="copy">Cóipeáil</string>
+    <string name="cut_all">Gearr gach</string>
+    <string name="cut">Gearr</string>
+    <string name="paste">Greamaigh</string>
+    <string name="clear_history">Glan stair</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Formáid chontráilte</string>
+</resources>

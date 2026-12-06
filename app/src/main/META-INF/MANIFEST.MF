@@ -1,0 +1,384 @@
+Manifest-Version: 1.0
+Created-By: 1.5.0_19 (Sun Microsystems Inc.)
+
+Name: res/drawable-hdpi/calculator_number_08_press.png
+SHA1-Digest: ZyygUD96AW39ew6wTQATcEjaK90=
+
+Name: res/drawable-hdpi/calculator_keypad_5_4_press.png
+SHA1-Digest: T7S2Zzv3WZguZdNtzbVnp0XGNIQ=
+
+Name: res/drawable-hdpi/calculator_keypad_1_2_press.png
+SHA1-Digest: eefUCl8ejOi5aceBNd+j939DmvQ=
+
+Name: res/drawable-hdpi/calculator_icon_05.png
+SHA1-Digest: zb99pExJ3dhgsdHR/AbfL2NnJ/k=
+
+Name: res/drawable-hdpi/calculator_number_06.png
+SHA1-Digest: jnPQ3w5bRhaRczL6hqtCl8Uk35o=
+
+Name: res/drawable-hdpi/calculator_keypad_5_7_press.png
+SHA1-Digest: LJZ7yj/vbV6ZMfuL+rxQ1RKKlBQ=
+
+Name: res/drawable-hdpi/calculator_number_08.png
+SHA1-Digest: rcAX0ExLW2Vx3VoBPDcn55/nyrU=
+
+Name: res/drawable-hdpi/calculator_icon_04.png
+SHA1-Digest: /6FC5W9IRZv1wlRyiADAKpVIbnM=
+
+Name: res/drawable-hdpi/calculator_icon_plusminus_press.png
+SHA1-Digest: w05RSbrMzk0GeoI+1lTAxJuOC0w=
+
+Name: res/drawable-hdpi/calculator_keypad_4_3_press.png
+SHA1-Digest: 9Q2St48NIPe76lSfwccrRasQ7KA=
+
+Name: res/drawable-hdpi/calculator_keypad_2_1.png
+SHA1-Digest: OaLbNlWKVzP+olAncLf2IcK27Rc=
+
+Name: res/drawable-hdpi/calculator_keypad_5_2_press.png
+SHA1-Digest: VcejxN5NPG1l/CqKK3Nq/xOmNX0=
+
+Name: res/drawable-hdpi/calculator_keypad_4_1_press.png
+SHA1-Digest: TJNQMbtAZi7hXLP3uy85qV68Edw=
+
+Name: res/drawable-hdpi/calculator_number_07.png
+SHA1-Digest: R2i54B/k5dBHkaWdwINVUavo3xE=
+
+Name: res/drawable-hdpi/calculator_keypad_3_2.png
+SHA1-Digest: d2cXeYqZ6ejiFpDO8BfMEIS8lmk=
+
+Name: res/drawable-hdpi/calculator_number_00.png
+SHA1-Digest: XgQKjWRs9XgKkdeAQsv65Iv2l08=
+
+Name: res/drawable-hdpi/calculator_keypad_4_5_press.png
+SHA1-Digest: 4r/zu3tMqynohoQAFKjnOQU5Ojg=
+
+Name: res/drawable-hdpi/calculator_keypad_3_7_press.png
+SHA1-Digest: NwZDQtWAwvr7yc9iiKyOqqdGQ3s=
+
+Name: res/drawable-hdpi/calculator_icon_06_press.png
+SHA1-Digest: YbsVTJ0MQNZuD8P0+0eQBtEkTJE=
+
+Name: res/drawable-hdpi/calculator_keypad_bg.png
+SHA1-Digest: tRtxHvDGd3k2+VMyYQDSf/AGBtk=
+
+Name: res/drawable-hdpi/calculator_number_01_press.png
+SHA1-Digest: En85heIMXxkD42IW8yYZwhS+esg=
+
+Name: resources.arsc
+SHA1-Digest: KCeXsTQZZlgLcYdhKwjZpm2t56I=
+
+Name: res/drawable-hdpi/calculator_keypad_5_1.png
+SHA1-Digest: MMjieKwATFiFBIpaaJXGjwj7KOI=
+
+Name: res/drawable-hdpi/menu_clearhistory.png
+SHA1-Digest: /6Od7d6KVUwD32ZZGr6St6kAECo=
+
+Name: res/drawable-hdpi/calculator_keypad_5_5_press.png
+SHA1-Digest: IOOOz6urxXn63Bc9pkk0ee8TWoA=
+
+Name: res/drawable-hdpi/calculator_bg.png
+SHA1-Digest: mHlbGyXpc8KY9p7bZy/pp1AGpTo=
+
+Name: res/drawable-hdpi/calculator_icon_plusminus.png
+SHA1-Digest: 9dnYo1dOyJmUye4SUQBkKNLpW+M=
+
+Name: res/drawable-hdpi/calculator_icon_dot.png
+SHA1-Digest: IQoUZAOfKi+p0h4vFM6QJP84WqE=
+
+Name: res/drawable-hdpi/calculator_keypad_1_1.png
+SHA1-Digest: YzShpY8Jv1uOgrUQ66fBwS8S41A=
+
+Name: res/drawable-hdpi/calculator_number_01.png
+SHA1-Digest: TmuFqXIwmVEsBhzrudf7ehQ8ndQ=
+
+Name: res/drawable-hdpi/calculator_keypad_2_2_press.png
+SHA1-Digest: 0wBJc9qe5K33o24KDgmjfMVI51c=
+
+Name: res/drawable-hdpi/calculator_keypad_3_6_press.png
+SHA1-Digest: Wigeb6xXmnnTVbKZ9olUFMdnpjc=
+
+Name: res/drawable-hdpi/calculator_keypad_2_7.png
+SHA1-Digest: 6CJTRymmMDHG8EIQEydbVF92h8s=
+
+Name: res/drawable-hdpi/calculator_keypad_1_4.png
+SHA1-Digest: tz8/e1KKRj/LEnskpfNrdBkGDu8=
+
+Name: res/drawable-hdpi/calculator_icon_07_press.png
+SHA1-Digest: usGJ9R2+fNq5oQkkdV5CRsTI5AA=
+
+Name: res/drawable-hdpi/calculator_keypad_2_6.png
+SHA1-Digest: EZd+SnMDSMPcLrH5NGPtq0evv2E=
+
+Name: res/drawable-hdpi/calculator_keypad_1_7_press.png
+SHA1-Digest: OnIqKLDOGPEzr31v4N4bbLKlZzo=
+
+Name: res/drawable-hdpi/calculator_keypad_4_6_press.png
+SHA1-Digest: L4TCXcEZRgA8NNsuhgWvR9/yUpc=
+
+Name: res/drawable-hdpi/calculator_number_04.png
+SHA1-Digest: 1027QZ3/ElCTnZ0XtZeKUZSOYWA=
+
+Name: res/drawable-hdpi/calculator_keypad_1_1_press.png
+SHA1-Digest: TeFyroAnQhLEzj2OEaAnXHyV1AM=
+
+Name: res/drawable-hdpi/calculator_icon_05_press.png
+SHA1-Digest: RRzo/BbW6DutP1xEMbeQhHbQsbE=
+
+Name: res/drawable-hdpi/calculator_icon_07.png
+SHA1-Digest: eN8tXogc0f5v2xcvfTGPO7agsgA=
+
+Name: res/drawable-hdpi/calculator_keypad_1_5_press.png
+SHA1-Digest: q53PsdIldFSuOLGz6PToRceLAfo=
+
+Name: res/drawable-hdpi/calculator_keypad_5_5.png
+SHA1-Digest: ZV2crlcw4dx+JRuLaCYz5MuzYpo=
+
+Name: res/drawable-hdpi/calculator_keypad_3_6.png
+SHA1-Digest: Jh/m3YcPXkzRToP5qgu/3TgAcPw=
+
+Name: res/drawable-hdpi/calculator_keypad_2_7_press.png
+SHA1-Digest: vEOegNthwPuYE0ufacOl/oEZCac=
+
+Name: res/drawable-hdpi/calculator_keypad_5_1_press.png
+SHA1-Digest: LoVGq0actKrQTnq+Rj5WLCpy34k=
+
+Name: res/drawable-hdpi/menu_advanced.png
+SHA1-Digest: sVr8YAP04rni5RxVh2rcaiNzKaE=
+
+Name: res/drawable-hdpi/calculator_keypad_1_3_press.png
+SHA1-Digest: ToDQ1E7IBkv2fIWtFilxQTqZG5Y=
+
+Name: res/drawable-hdpi/calculator_keypad_4_4.png
+SHA1-Digest: IFY6ulQfW0zZu+UQ4qvxzaRhifE=
+
+Name: res/drawable-hdpi/calculator_keypad_4_5.png
+SHA1-Digest: 0DJhGbbvEKqIYD8Y5jVNjQocYlk=
+
+Name: res/drawable-hdpi/calculator_keypad_5_2.png
+SHA1-Digest: pk3vju+IwzqJHngblkb+sWdbDZk=
+
+Name: res/drawable-hdpi/calculator_keypad_1_2.png
+SHA1-Digest: r1gI7BLhcFLW2O37RO7BDojGtVY=
+
+Name: res/drawable-hdpi/calculator_down_handle_h.png
+SHA1-Digest: lBF5OOTIbbyge4vwu9zYssz8UOw=
+
+Name: res/drawable-hdpi/calculator_keypad_3_1_press.png
+SHA1-Digest: U7+z+bziBVR9auCe9y4jjURsa/8=
+
+Name: res/drawable-hdpi/calculator_up_handle.png
+SHA1-Digest: e3sowsixJ3UMLDiXL3nDdysPVdo=
+
+Name: res/drawable-hdpi/calculator_keypad_5_3.png
+SHA1-Digest: qNXnU4GTjvOKOL5da85tN/izMVI=
+
+Name: res/drawable-hdpi/calculator_keypad_3_4.png
+SHA1-Digest: x41BqmWi2QFtOfW3scOp/BFPJeo=
+
+Name: res/drawable-hdpi/calculator_icon_01_press.png
+SHA1-Digest: YJLr1EiO+DFlRzfFnfCvjyOCf6I=
+
+Name: res/drawable-hdpi/calculator_keypad_4_1.png
+SHA1-Digest: Yke12TTFcNoy4ZRpRPiFIiVBOKo=
+
+Name: res/drawable-hdpi/calculator_keypad_2_3_press.png
+SHA1-Digest: JdWP4mmmsfw3Qz1ufQrslC+edcI=
+
+Name: assets/fonts/Input_TouchWiz_2010304.ttf
+SHA1-Digest: yONfgmpz/G+uc0+LNKi785rBquI=
+
+Name: res/drawable-hdpi/calculator_icon_dot_press.png
+SHA1-Digest: 0n+gdEDQX/KAnR/PS0HCQUjbx7g=
+
+Name: AndroidManifest.xml
+SHA1-Digest: J/VY+22xU9sj3yEdNzSpXViuA6A=
+
+Name: res/drawable-hdpi/calculator_number_00_press.png
+SHA1-Digest: aPwAiB53KENS88qixLRhSF6aSVg=
+
+Name: res/drawable-hdpi/calculator_keypad_1_6.png
+SHA1-Digest: Xz+d0E9z1Z0Y90IZ6X4i14C4tF4=
+
+Name: res/drawable-hdpi/calculator_icon_08.png
+SHA1-Digest: RNnHiCTPhnVAXSh41vA3q64sWA0=
+
+Name: res/drawable-hdpi/calculator_keypad_5_4.png
+SHA1-Digest: YLCtTDRASWiKBxsBGFp5QQEWpBE=
+
+Name: res/drawable-hdpi/calculator_keypad_2_5.png
+SHA1-Digest: LG546KjxCNmGko/OBkx11JmrkEw=
+
+Name: res/drawable-hdpi/calculator_icon_06.png
+SHA1-Digest: nhe8+6sTg4lGym/tbJ3XcM6w/AY=
+
+Name: res/drawable-hdpi/calculator_keypad_4_4_press.png
+SHA1-Digest: Wg6C/QXY8X4LEk5NAmwJruCNEXY=
+
+Name: res/layout-land/main.xml
+SHA1-Digest: I0xleCYwjCfj8PxF9TrNhXI92is=
+
+Name: res/drawable-hdpi/calculator_icon_02.png
+SHA1-Digest: j8jBESFwer11ZtKRepWlCZoS+JM=
+
+Name: res/drawable-hdpi/calculator_icon_02_press.png
+SHA1-Digest: 0qOZBqy6Po/6Ybzw30TTZRLqCqA=
+
+Name: res/drawable-hdpi/calculator_keypad_3_2_press.png
+SHA1-Digest: yvjGYvnayFCzPpAiUHdouZamgGo=
+
+Name: res/drawable-hdpi/calculator_keypad_3_3_press.png
+SHA1-Digest: /dgR8odZ8C74fTz1Hwqaz0O4254=
+
+Name: res/drawable-hdpi/calculator_number_02_press.png
+SHA1-Digest: c+qrSyVp9juTHdpTrfTOrN/Wv3M=
+
+Name: res/drawable-hdpi/calculator_number_03_press.png
+SHA1-Digest: fpzZ06VGb7hLzb2sv1YXIKa1iXw=
+
+Name: res/drawable-hdpi/calculator_number_02.png
+SHA1-Digest: 4/TkFfVTBCmTmAn+7P7fSiwj4Gs=
+
+Name: res/drawable-hdpi/calculator_keypad_5_6_press.png
+SHA1-Digest: O8vcnKw5qukwCuIAu616LdrP6m0=
+
+Name: res/drawable-hdpi/calculator_keypad_1_3.png
+SHA1-Digest: U6aOQ1MFzRY3icA+rCtgpLeoCJo=
+
+Name: res/drawable-hdpi/calculator_number_07_press.png
+SHA1-Digest: LkJtOSWbThMzENDuEknX1ruD68s=
+
+Name: res/drawable-hdpi/calculator_keypad_1_4_press.png
+SHA1-Digest: 8OloXghuxlBFYTe6eH9EIBEknN0=
+
+Name: assets/fonts/GS45_EU_TouchWiz.ttf
+SHA1-Digest: eKYcCPzyhFZOucHWtXT7AOHZnhA=
+
+Name: res/drawable-hdpi/calculator_keypad_3_7.png
+SHA1-Digest: exeFRnR5/rF5HkFbBTq4mG0WrGY=
+
+Name: res/drawable-hdpi/calculator_keypad_5_7.png
+SHA1-Digest: Uwa2aF8YA98AeH1uT4GI6MYG248=
+
+Name: res/drawable-hdpi/calculator_keypad_3_5.png
+SHA1-Digest: q66lLYVi1RR5Lzpm9ndPi0efJmg=
+
+Name: res/drawable-hdpi/calculator_icon_08_press.png
+SHA1-Digest: idaoHhvjcsE+j+VcMQn+LXPuDMU=
+
+Name: res/drawable-hdpi/calculator_keypad_2_5_press.png
+SHA1-Digest: NwuC2g5nFAnlIsLIQwaaV2nvTvI=
+
+Name: assets/fonts/Kpad_TouchWiz_2010205.ttf
+SHA1-Digest: lKDmCg7R7h5wXnXVhuUfJDCN43c=
+
+Name: res/drawable-hdpi/calculator_keypad_2_3.png
+SHA1-Digest: W3ZXnJOCxDYvXb4TEWkPy0Q+HoE=
+
+Name: res/drawable-hdpi/calculator_icon_04_press.png
+SHA1-Digest: X74o3Z/KP6EBDVzhLhsIBI4Wv6k=
+
+Name: res/drawable-hdpi/icon.png
+SHA1-Digest: zFW4THF8KxyogA3qM3SpSkz2+CY=
+
+Name: res/drawable-hdpi/calculator_number_05_press.png
+SHA1-Digest: UiU5dMQIE3GuUi6vPVTYnMx62OI=
+
+Name: res/drawable-hdpi/calculator_keypad_3_3.png
+SHA1-Digest: qljBEP2HfMrONE/b+KBgmf7iHIs=
+
+Name: res/drawable-hdpi/calculator_icon_01.png
+SHA1-Digest: Sfm7VRCwEokCYJcVPA5eKk6wvaM=
+
+Name: res/drawable-hdpi/calculator_keypad_2_4.png
+SHA1-Digest: FUcKEedIbBtPLJqXjSRnSF5XB1A=
+
+Name: res/drawable-hdpi/calculator_keypad_3_1.png
+SHA1-Digest: iVMru7FLUlS9jKSoBVgatZsQb18=
+
+Name: res/drawable-hdpi/calculator_keypad_1_6_press.png
+SHA1-Digest: bMaSYy6Npwv1i7iYNsN/1yonFME=
+
+Name: res/drawable-hdpi/calculator_keypad_4_2.png
+SHA1-Digest: 6h8vRaKPRAdr8vrevRVAm7fhTMo=
+
+Name: res/drawable-hdpi/calculator_keypad_4_6.png
+SHA1-Digest: CpZL3DwWbt7wvxs/1XkmyoEl4us=
+
+Name: res/drawable-hdpi/calculator_keypad_2_2.png
+SHA1-Digest: XT8AiA4EOPFfTrjW01QhrzvB1p8=
+
+Name: res/drawable-hdpi/menu_basic.png
+SHA1-Digest: 96ekY/zhYRwfwP9S9Foc3Cp7IGk=
+
+Name: res/drawable-hdpi/calculator_keypad_4_3.png
+SHA1-Digest: KbCWsO/ijTQWtSOCQx8ctFiTZok=
+
+Name: res/drawable-hdpi/calculator_keypad_1_5.png
+SHA1-Digest: CHCIch5j3PBIyiNYH1wCFX0VPdk=
+
+Name: res/drawable-hdpi/calculator_keypad_4_2_press.png
+SHA1-Digest: p3SkSml1LpcocqskrofX4E5d5D8=
+
+Name: res/drawable-hdpi/calculator_icon_03_press.png
+SHA1-Digest: At9U0SQQvMHuwKoyNIm84z/eWp0=
+
+Name: res/drawable-hdpi/calculator_keypad_3_4_press.png
+SHA1-Digest: JyH2k4eb41FDYmX1Z4Unn9UYWz8=
+
+Name: res/drawable-hdpi/calculator_keypad_1_7.png
+SHA1-Digest: 9Igew7M6MOqzFSgLJV22JjD9xfg=
+
+Name: res/drawable-hdpi/calculator_keypad_4_7.png
+SHA1-Digest: 9kEH160jc062lyZ1RPwjVVR4bxQ=
+
+Name: res/drawable-hdpi/calculator_up_handle_h.png
+SHA1-Digest: DJVLrKsrIvFK7/lDNwQBsLorKfo=
+
+Name: res/drawable-hdpi/calculator_icon_03.png
+SHA1-Digest: Gk8Ys8J4EhFN2tImi7peJ+M1tgo=
+
+Name: res/drawable-hdpi/calculator_down_handle.png
+SHA1-Digest: TW+5ZnCORGnH1mmTsCeY6upH7jM=
+
+Name: res/drawable-hdpi/calculator_number_09.png
+SHA1-Digest: O0adS7jpHRGtrpaW3+6kN2AJFYY=
+
+Name: res/drawable-hdpi/calculator_number_04_press.png
+SHA1-Digest: +B9GSBF8lnYYMMFuKnObllvvqPs=
+
+Name: res/drawable-hdpi/calculator_keypad_2_4_press.png
+SHA1-Digest: 0R3LvEcU/5JlfYp6sgT0ug5Ra1o=
+
+Name: res/drawable-hdpi/calculator_number_03.png
+SHA1-Digest: w8rQHTPDB5WuSR89kelrdCATqgg=
+
+Name: res/drawable-hdpi/calculator_number_06_press.png
+SHA1-Digest: R/Uxw7ajY7cMF2ampPvQLXLM0kA=
+
+Name: res/drawable-hdpi/calculator_number_09_press.png
+SHA1-Digest: RLOHemkoeoOtWZz2ZI7Q6fcNff8=
+
+Name: res/drawable-hdpi/calculator_keypad_2_1_press.png
+SHA1-Digest: 4VtvVMHCcIHAOT9BEVicfvU+cSg=
+
+Name: res/drawable-hdpi/calculator_keypad_3_5_press.png
+SHA1-Digest: rD4rdVu5eqWUY1igOYI3C80rpU8=
+
+Name: res/drawable-hdpi/calculator_keypad_5_6.png
+SHA1-Digest: NX93UCAK6Kk9s4Eg7V7slyNW398=
+
+Name: res/drawable-hdpi/calculator_keypad_2_6_press.png
+SHA1-Digest: ql90U7cTvgoRs/GKQfWo+r3gI90=
+
+Name: res/layout/main.xml
+SHA1-Digest: EK2Cx7IB+jNngBi4YI2kBfXmXBs=
+
+Name: res/drawable-hdpi/calculator_number_05.png
+SHA1-Digest: t6eOkJuWwV/BdtRxsPb+0IW4Zg8=
+
+Name: res/drawable-hdpi/calculator_keypad_4_7_press.png
+SHA1-Digest: N83OgQEwT8eY20s9m/KxjWxh3Xg=
+
+Name: res/drawable-hdpi/calculator_keypad_5_3_press.png
+SHA1-Digest: yDGIiqRsa4CbpjVl30ntMY2+ky8=
+

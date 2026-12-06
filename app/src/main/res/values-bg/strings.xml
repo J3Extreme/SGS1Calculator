@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калкyлатор</string>
+    <string name="error">Неправилен формат</string>
+    <string name="Error1">Неправилен формат</string>
+    <string name="Error2">Неправилен формат</string>
+    <string name="Error3">Неправилен формат</string>
+    <string name="Error17">Неправилен формат</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Инженерен калкулатор</string>
+    <string name="basic">Обикновен калкулатор</string>
+    <string name="copy_all">Копирай всички</string>
+    <string name="copy">Копиране</string>
+    <string name="cut_all">Изрязване на всички</string>
+    <string name="cut">Отрежи</string>
+    <string name="paste">Поставяне</string>
+    <string name="clear_history">Изтриване на хронология</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Неправилен формат</string>
+</resources>

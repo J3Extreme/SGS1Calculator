@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rechner</string>
+    <string name="error">Falsches Format</string>
+    <string name="Error1">Falsches Format</string>
+    <string name="Error2">Falsches Format</string>
+    <string name="Error3">Falsches Format</string>
+    <string name="Error17">Falsches Format</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Wissenschaftlicher Taschenrechner</string>
+    <string name="basic">Einfacher Taschenrechner</string>
+    <string name="copy_all">Alle kopieren</string>
+    <string name="copy">Kopieren</string>
+    <string name="cut_all">Alle ausschneiden</string>
+    <string name="cut">Ausschneiden</string>
+    <string name="paste">Einfügen</string>
+    <string name="clear_history">Verlauf löschen</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Falsches Format</string>
+</resources>

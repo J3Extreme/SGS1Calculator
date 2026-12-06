@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Laskin</string>
+    <string name="error">Väärä muoto</string>
+    <string name="Error1">Väärä muoto</string>
+    <string name="Error2">Väärä muoto</string>
+    <string name="Error3">Väärä muoto</string>
+    <string name="Error17">Väärä muoto</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Tieteellinen laskin</string>
+    <string name="basic">Yksinkertainen laskin</string>
+    <string name="copy_all">Kopioi kaikki</string>
+    <string name="copy">Kopioi</string>
+    <string name="cut_all">Leikkaa kaikki</string>
+    <string name="cut">Poimi</string>
+    <string name="paste">Liitä</string>
+    <string name="clear_history">Tyhjennä sivuhistoria</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Väärä muoto</string>
+</resources>

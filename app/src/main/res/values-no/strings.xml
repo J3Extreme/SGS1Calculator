@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator</string>
+    <string name="error">Feil format</string>
+    <string name="Error1">Feil format</string>
+    <string name="Error2">Feil format</string>
+    <string name="Error3">Feil format</string>
+    <string name="Error17">Feil format</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Vitenskapelig kalkulator</string>
+    <string name="basic">Enkel kalkulator</string>
+    <string name="copy_all">Kopier alle</string>
+    <string name="copy">Kopier</string>
+    <string name="cut_all">Klipp alle</string>
+    <string name="cut">Klipp</string>
+    <string name="paste">Lim inn</string>
+    <string name="clear_history">Tøm logg</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Feil format</string>
+</resources>

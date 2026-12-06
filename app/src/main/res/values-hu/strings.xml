@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulátor</string>
+    <string name="error">Helytelen formátum</string>
+    <string name="Error1">Helytelen formátum</string>
+    <string name="Error2">Helytelen formátum</string>
+    <string name="Error3">Helytelen formátum</string>
+    <string name="Error17">Helytelen formátum</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Tudományos számológép</string>
+    <string name="basic">Egyszerű számológép</string>
+    <string name="copy_all">Összes másolása</string>
+    <string name="copy">Másol</string>
+    <string name="cut_all">Minden kivágása</string>
+    <string name="cut">Kivág</string>
+    <string name="paste">Beilleszt</string>
+    <string name="clear_history">Előzmények törlése</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Helytelen formátum</string>
+</resources>

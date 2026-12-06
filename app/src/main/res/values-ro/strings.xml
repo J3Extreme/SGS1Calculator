@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="error">Format greşit</string>
+    <string name="Error1">Format greşit</string>
+    <string name="Error2">Format greşit</string>
+    <string name="Error3">Format greşit</string>
+    <string name="Error17">Format greşit</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Calculator ştiinţific</string>
+    <string name="basic">Calculator simplu</string>
+    <string name="copy_all">Copiere toate</string>
+    <string name="copy">Copiere</string>
+    <string name="cut_all">Tăiere integrală</string>
+    <string name="cut">Tăiere</string>
+    <string name="paste">Lipire</string>
+    <string name="clear_history">Ştergere istoric</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Format greşit</string>
+</resources>

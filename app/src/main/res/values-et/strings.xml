@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulaator</string>
+    <string name="error">Vale vorming</string>
+    <string name="Error1">Vale vorming</string>
+    <string name="Error2">Vale vorming</string>
+    <string name="Error3">Vale vorming</string>
+    <string name="Error17">Vale vorming</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Teaduskalkulaator</string>
+    <string name="basic">Lihtne kalkulaator</string>
+    <string name="copy_all">Kopeeri kõik</string>
+    <string name="copy">Kopeeri</string>
+    <string name="cut_all">Lõika kõik</string>
+    <string name="cut">Lõika</string>
+    <string name="paste">Kleebi</string>
+    <string name="clear_history">Kustuta ajalugu</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Vale vorming</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skaičiuotuvas</string>
+    <string name="error">Neteisingas formatas</string>
+    <string name="Error1">Neteisingas formatas</string>
+    <string name="Error2">Neteisingas formatas</string>
+    <string name="Error3">Neteisingas formatas</string>
+    <string name="Error17">Neteisingas formatas</string>
+    <string name="OK">Ger.</string>
+    <string name="advanced">Mokslinis skaičiuotuvas</string>
+    <string name="basic">Paprastas skaičiuotuvas</string>
+    <string name="copy_all">Kopijuoti viską</string>
+    <string name="copy">Kopijuoti</string>
+    <string name="cut_all">Iškirpti visus</string>
+    <string name="cut">Iškirpti</string>
+    <string name="paste">Įklijuoti</string>
+    <string name="clear_history">Išvalyti istoriją</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Neteisingas formatas</string>
+</resources>

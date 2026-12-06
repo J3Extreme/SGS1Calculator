@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="error">Формат дұрыс емес</string>
+    <string name="Error1">Формат дұрыс емес</string>
+    <string name="Error2">Формат дұрыс емес</string>
+    <string name="Error3">Формат дұрыс емес</string>
+    <string name="Error17">Формат дұрыс емес</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Шебер калькулятор</string>
+    <string name="basic">Қарапайым калькулятор</string>
+    <string name="copy_all">Бәрін көшіру</string>
+    <string name="copy">Көшіру</string>
+    <string name="cut_all">Барлығын қиып алу</string>
+    <string name="cut">Кесу</string>
+    <string name="paste">Қою</string>
+    <string name="clear_history">Журналды тазарту</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Формат дұрыс емес</string>
+</resources>

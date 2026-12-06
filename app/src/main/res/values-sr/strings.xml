@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalkulator</string>
+    <string name="error">Pogrešan format</string>
+    <string name="Error1">Pogrešan format</string>
+    <string name="Error2">Pogrešan format</string>
+    <string name="Error3">Pogrešan format</string>
+    <string name="Error17">Pogrešan format</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Naučni kalkulator</string>
+    <string name="basic">Jednostavan kalkulator</string>
+    <string name="copy_all">Kopiraj sve</string>
+    <string name="copy">Kopiraj</string>
+    <string name="cut_all">Iseci sve</string>
+    <string name="cut">Iseci</string>
+    <string name="paste">Zalepi</string>
+    <string name="clear_history">Obriši istoriju</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Pogrešan format</string>
+</resources>

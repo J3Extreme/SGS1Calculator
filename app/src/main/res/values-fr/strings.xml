@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculatrice</string>
+    <string name="error">Format incorrect</string>
+    <string name="Error1">Format incorrect</string>
+    <string name="Error2">JFormat incorrect</string>
+    <string name="Error3">Format incorrect</string>
+    <string name="Error17">Format incorrect</string>
+    <string name="OK">OK</string>
+    <string name="advanced">Calculatrice scientifique</string>
+    <string name="basic">Calcul simple</string>
+    <string name="copy_all">Copier tout</string>
+    <string name="copy">Copier</string>
+    <string name="cut_all">Couper tout</string>
+    <string name="cut">Couper</string>
+    <string name="paste">Coller</string>
+    <string name="clear_history">Effacer l\'historique</string>
+    <string name="Etc">***</string>
+    <string name="errorparen">Format incorrect</string>
+</resources>
